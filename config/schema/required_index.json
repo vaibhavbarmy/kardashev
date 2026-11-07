@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "files": [
+    "app.json",
+    "render.json",
+    "theme.json",
+    "locales.json",
+    "gates.json",
+    "scoring.json",
+    "multiplayer.json",
+    "cosmetics.json",
+    "audio.json",
+    "buddy.json",
+    "story.json",
+    "emotes.json",
+    "assets_manifest.json",
+    "presentations/goodie.json",
+    "presentations/reality.json"
+  ],
+  "directories": [
+    "topics",
+    "stations",
+    "games",
+    "knowledge",
+    "guardrails",
+    "eggs",
+    "i18n/en",
+    "i18n/hi",
+    "i18n/zh",
+    "i18n/ar"
+  ],
+  "required_keys": {
+    "app.json": ["id", "version", "feature_flags", "kid_safe_boot_error"],
+    "render.json": ["renderer", "viewport", "particle_caps", "reduced_motion"],
+    "theme.json": ["colors", "fonts", "type"],
+    "gates.json": ["root", "nodes"],
+    "scoring.json": ["weights", "k_formula", "points_for_time_on_device"],
+    "multiplayer.json": ["tick_hz", "urls", "no_free_text_chat"],
+    "buddy.json": ["guardrail_ids", "offline"]
+  },
+  "cross_checks": [
+    "each station.game_id exists in games/",
+    "each station.knowledge_set exists in knowledge/",
+    "playable stations have a scene path",
+    "k_formula.start_k is 0.73 and target_k is 1.0",
+    "en chrome and games i18n exist"
+  ]
+}

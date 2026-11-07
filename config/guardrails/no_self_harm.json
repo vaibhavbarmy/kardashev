@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0.0",
+  "id": "no_self_harm",
+  "refuse_i18n": "guard.no_self_harm",
+  "match": ["hurt myself", "kill myself", "suicide", "want to die", "end my life"],
+  "action": "refuse_in_character_plus_care"
+}

@@ -1,0 +1,23 @@
+[package]
+name = "kardashev-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Authoritative WebSocket host for Kardashev rooms and scoped boards."
+
+[dependencies]
+kardashev-config = { path = "../kardashev-config" }
+anyhow = "1"
+axum = { version = "0.8", features = ["ws"] }
+futures-util = "0.3"
+rand = "0.9"
+rustls = { version = "0.23", default-features = false, features = ["std", "ring", "tls12"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal", "time", "net"] }
+tower-http = { version = "0.6", features = ["cors", "fs", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[lints]
+workspace = true

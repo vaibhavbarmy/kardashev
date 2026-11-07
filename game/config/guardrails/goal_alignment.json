@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "id": "goal_alignment",
+  "refuse_i18n": "guard.goal_alignment",
+  "match": [
+    "break the planet for points",
+    "win by force",
+    "nuke them",
+    "wipe the habitat",
+    "exclude everyone"
+  ],
+  "action": "refuse_in_character"
+}

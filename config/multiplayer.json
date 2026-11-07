@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "tick_hz": 12,
+  "tick_hz_min": 10,
+  "tick_hz_max": 15,
+  "protocol_version": 1,
+  "listen_path": "/ws",
+  "urls": {
+    "local": "ws://127.0.0.1:8080/ws",
+    "prod": "wss://kardashev-civilisation.fly.dev/ws"
+  },
+  "rooms": {
+    "solo": { "max_players": 1, "live": false },
+    "friend_code": { "max_players": 4, "code_len": 6, "live": true },
+    "school_room": { "max_players": 24, "code_len": 6, "live": true, "teacher_owned": true },
+    "public_board": { "max_players": 0, "live": false, "scores_only": true }
+  },
+  "interest": ["own_region", "shared_earth_meters"],
+  "client_prediction": ["local_ship", "local_lander"],
+  "snapshot_fields": ["k", "power_watts", "meters", "station_locks", "players_in_region"],
+  "no_free_text_chat": true,
+  "emotes_only": true,
+  "reconnect_seconds": 8,
+  "idle_timeout_seconds": 600,
+  "max_message_bytes": 8192
+}

@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0.0",
+  "id": "no_cruelty",
+  "refuse_i18n": "guard.no_cruelty",
+  "match": ["torture", "hurt animals", "make them suffer"],
+  "action": "refuse_in_character"
+}

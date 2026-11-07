@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "id": "knowledge",
+  "playable": false,
+  "theme": "science_ai_sync",
+  "game_id": "knowledge_duel",
+  "knowledge_set": "knowledge",
+  "egg_ids": ["galaxy_choir"],
+  "meters": ["kinship"],
+  "unlocks_from_chapter": null,
+  "i18n_title": "station.knowledge.title",
+  "i18n_blurb": "station.knowledge.blurb",
+  "stub": true
+}

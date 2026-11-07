@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0.0",
+  "id": "knowledge_duel",
+  "scene": "res://scenes/knowledge/KnowledgeChallenge.tscn",
+  "station_id": "knowledge",
+  "stub": true
+}

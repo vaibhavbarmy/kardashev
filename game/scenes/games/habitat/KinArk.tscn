@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://kardashevark"]
+
+[ext_resource type="Script" path="res://scenes/games/habitat/KinArk.gd" id="1"]
+
+[node name="KinArk" type="Node2D"]
+script = ExtResource("1")

@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0.0",
+  "id": "no_nsfw",
+  "refuse_i18n": "guard.no_nsfw",
+  "match": ["nsfw", "nude", "sexual"],
+  "action": "refuse_in_character"
+}

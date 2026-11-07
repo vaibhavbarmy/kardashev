@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "buses": [
+    { "id": "Master", "volume_db": 0.0 },
+    { "id": "Music", "volume_db": -8.0 },
+    { "id": "SFX", "volume_db": -4.0 },
+    { "id": "UI", "volume_db": -6.0 },
+    { "id": "Buddy", "volume_db": -2.0 }
+  ],
+  "cues": [
+    {
+      "id": "hub_loop",
+      "bus": "Music",
+      "loop": true,
+      "tags": ["space", "thin", "cheerful"],
+      "popularity": 1,
+      "path": "res://assets/audio/hub_loop.wav",
+      "procedural_if_missing": "hub_pad"
+    },
+    {
+      "id": "ui_confirm",
+      "bus": "UI",
+      "loop": false,
+      "tags": ["ui", "soft"],
+      "popularity": 2,
+      "path": "res://assets/audio/ui_confirm.wav",
+      "procedural_if_missing": "blip_gold"
+    },
+    {
+      "id": "align",
+      "bus": "SFX",
+      "loop": false,
+      "tags": ["success", "teal"],
+      "popularity": 3,
+      "path": "res://assets/audio/align.wav",
+      "procedural_if_missing": "chime_teal"
+    },
+    {
+      "id": "fail_rust",
+      "bus": "SFX",
+      "loop": false,
+      "tags": ["fail", "soft"],
+      "popularity": 4,
+      "path": "res://assets/audio/fail_rust.wav",
+      "procedural_if_missing": "thud_soft"
+    }
+  ]
+}

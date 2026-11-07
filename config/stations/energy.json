@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "energy",
+  "playable": true,
+  "theme": "solar_wind_hydro_geo_ocean_fusion",
+  "game_id": "insolation_weave",
+  "knowledge_set": "energy",
+  "egg_ids": ["dyson_draft"],
+  "meters": ["energy"],
+  "unlocks_from_chapter": "wake",
+  "i18n_title": "station.energy.title",
+  "i18n_blurb": "station.energy.blurb",
+  "region": "day_terminator",
+  "surprise_tables": [
+    { "id": "aurora_hint", "weight": 0.12, "i18n": "surprise.aurora_hint" }
+  ]
+}

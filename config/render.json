@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "renderer": "gl_compatibility",
+  "renderer_mobile": "gl_compatibility",
+  "renderer_web": "gl_compatibility",
+  "viewport": {
+    "width": 1280,
+    "height": 720,
+    "stretch_mode": "canvas_items",
+    "stretch_aspect": "expand"
+  },
+  "clear_color": "#07080C",
+  "particle_caps": {
+    "desktop": 80,
+    "mobile": 32,
+    "web": 24,
+    "reduced_motion": 8
+  },
+  "star_layers": {
+    "far": 90,
+    "mid": 50,
+    "near": 24,
+    "reduced_motion_far": 40,
+    "reduced_motion_mid": 16,
+    "reduced_motion_near": 0
+  },
+  "meteors": {
+    "enabled": true,
+    "max_simultaneous": 2,
+    "interval_seconds": 18.0,
+    "reduced_motion": false
+  },
+  "reduced_motion": {
+    "default": false,
+    "disable_terminator_pulse": true,
+    "disable_star_twinkle": true,
+    "disable_screen_shake": true,
+    "ui_fade_seconds": 0.05
+  },
+  "touch_min_px": 44,
+  "shadows": false,
+  "msaa": 0,
+  "max_fps": 60,
+  "web_single_thread": true
+}

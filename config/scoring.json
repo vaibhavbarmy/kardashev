@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "points_for_time_on_device": false,
+  "weights": {
+    "correctness": 4.0,
+    "few_attempts": 2.5,
+    "coordination": 2.0,
+    "k_aligned_action": 3.0,
+    "force_action": -5.0,
+    "redraw_waste": -0.4,
+    "knowledge_first_try": 1.5
+  },
+  "attempt_bonus_curve": [
+    { "attempts": 1, "multiplier": 1.0 },
+    { "attempts": 2, "multiplier": 0.7 },
+    { "attempts": 3, "multiplier": 0.4 },
+    { "attempts": 4, "multiplier": 0.15 }
+  ],
+  "adaptive": {
+    "raise_bloom_after_clean_wins": 2,
+    "raise_physics_noise_after_clean_wins": 2,
+    "lower_after_fails": 2,
+    "min_bloom": 1,
+    "max_bloom": 4
+  },
+  "k_formula": {
+    "name": "sagan",
+    "expression": "(log10(P) - 6) / 10",
+    "type1_watts": 1e16,
+    "start_k": 0.73,
+    "target_k": 1.0
+  },
+  "lock_station_if_meter_below": 0.15,
+  "force_actions": ["detonate_warhead", "hard_landing", "exclusion", "habitat_wipe", "overload_burn"]
+}

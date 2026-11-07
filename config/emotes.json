@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0.0",
+  "note": "COPPA-safe. No free-text kid-to-kid chat. Preset emotes only.",
+  "presets": [
+    { "id": "wave", "i18n": "emote.wave", "glyph": "~" },
+    { "id": "align", "i18n": "emote.align", "glyph": "+" },
+    { "id": "wait", "i18n": "emote.wait", "glyph": ".." },
+    { "id": "good", "i18n": "emote.good", "glyph": "*" },
+    { "id": "need_help", "i18n": "emote.need_help", "glyph": "?" }
+  ]
+}

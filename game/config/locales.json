@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "default": "en",
+  "fallback": "en",
+  "rtl": ["ar"],
+  "locales": [
+    {
+      "id": "en",
+      "bcp47": "en",
+      "label": "English",
+      "status": "complete",
+      "covers": ["gates", "hub", "buddy", "games", "knowledge", "eggs"]
+    },
+    {
+      "id": "hi",
+      "bcp47": "hi",
+      "label": "हिन्दी",
+      "status": "chrome",
+      "covers": ["gates", "hub", "buddy"],
+      "gameplay_fallback": "en"
+    },
+    {
+      "id": "zh",
+      "bcp47": "zh-Hans",
+      "label": "简体中文",
+      "status": "chrome",
+      "covers": ["gates", "hub", "buddy"],
+      "gameplay_fallback": "en"
+    },
+    {
+      "id": "ar",
+      "bcp47": "ar",
+      "label": "العربية",
+      "status": "chrome",
+      "covers": ["gates", "hub", "buddy"],
+      "gameplay_fallback": "en"
+    }
+  ]
+}

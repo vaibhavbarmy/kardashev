@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "id": "galaxy_choir",
+  "type": 3,
+  "kid_safe": true,
+  "scene": "res://scenes/eggs/GalaxyChoir.tscn",
+  "unlock": {
+    "knowledge_clears": 3,
+    "or_station": "habitat",
+    "min_score": 36
+  },
+  "i18n_title": "egg.choir.title",
+  "i18n_body": "egg.choir.body"
+}

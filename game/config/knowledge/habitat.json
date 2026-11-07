@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "id": "habitat",
+  "items": [
+    {
+      "id": "soft_land",
+      "bloom": 1,
+      "prompt_i18n": "know.habitat.soft_land.q",
+      "choices": [
+        { "id": "a", "i18n": "know.habitat.soft_land.a", "correct": true },
+        { "id": "b", "i18n": "know.habitat.soft_land.b", "correct": false },
+        { "id": "c", "i18n": "know.habitat.soft_land.c", "correct": false }
+      ],
+      "misconception": "know.habitat.soft_land.miss",
+      "hint_i18n": "know.habitat.soft_land.hint"
+    },
+    {
+      "id": "biome",
+      "bloom": 2,
+      "prompt_i18n": "know.habitat.biome.q",
+      "choices": [
+        { "id": "a", "i18n": "know.habitat.biome.a", "correct": true },
+        { "id": "b", "i18n": "know.habitat.biome.b", "correct": false },
+        { "id": "c", "i18n": "know.habitat.biome.c", "correct": false }
+      ],
+      "misconception": "know.habitat.biome.miss",
+      "hint_i18n": "know.habitat.biome.hint"
+    }
+  ]
+}

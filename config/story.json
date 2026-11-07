@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "id": "planetary_threshold",
+  "title_i18n": "story.title",
+  "chapters": [
+    {
+      "id": "wake",
+      "i18n": "story.wake",
+      "unlocks": ["energy"],
+      "k_target": 0.78
+    },
+    {
+      "id": "hold_fire",
+      "i18n": "story.hold_fire",
+      "unlocks": ["peace"],
+      "requires_stations": ["energy"],
+      "k_target": 0.86
+    },
+    {
+      "id": "soft_ground",
+      "i18n": "story.soft_ground",
+      "unlocks": ["habitat"],
+      "requires_stations": ["energy", "peace"],
+      "k_target": 0.94
+    },
+    {
+      "id": "threshold",
+      "i18n": "story.threshold",
+      "unlocks": [],
+      "requires_stations": ["energy", "peace", "habitat"],
+      "k_target": 1.0
+    }
+  ]
+}

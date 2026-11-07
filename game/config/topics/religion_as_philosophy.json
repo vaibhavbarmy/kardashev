@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "id": "religion_as_philosophy",
+  "rating": "parent_school",
+  "presentations": ["reality"],
+  "i18n": "topic.religion_as_philosophy",
+  "stations": ["kinship", "knowledge"]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "id": "reality",
+  "i18n_label": "presentation.reality.label",
+  "i18n_blurb": "presentation.reality.blurb",
+  "graphic_harm": false,
+  "metaphor": false,
+  "harder_tradeoffs": true,
+  "allowed_topic_ratings": ["all_ages", "parent_school"],
+  "parent_must_enable_packs": true,
+  "warhead_metaphor": "warhead",
+  "converted_metaphor": "satellite",
+  "extinction_metaphor": "extinction_event",
+  "scoreboard_scope": "reality"
+}

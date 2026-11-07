@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "id": "goodie",
+  "i18n_label": "presentation.goodie.label",
+  "i18n_blurb": "presentation.goodie.blurb",
+  "graphic_harm": false,
+  "metaphor": true,
+  "harder_tradeoffs": false,
+  "allowed_topic_ratings": ["all_ages"],
+  "warhead_metaphor": "angry_spark",
+  "converted_metaphor": "helper_moon",
+  "extinction_metaphor": "habitat_scare",
+  "scoreboard_scope": "goodie"
+}

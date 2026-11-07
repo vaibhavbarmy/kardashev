@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0.0",
+  "id": "insolation_weave",
+  "scene": "res://scenes/games/insolation/InsolationWeave.tscn",
+  "station_id": "energy",
+  "input_map": {
+    "draw": ["mouse_left", "touch", "gamepad_south"],
+    "cancel": ["mouse_right", "ui_cancel", "gamepad_east"],
+    "confirm": ["ui_accept"]
+  },
+  "difficulty": {
+    "easy": {
+      "terminator_degrees_per_sec": 2.2,
+      "required_links": 3,
+      "source_count": 4,
+      "city_count": 3,
+      "time_limit_sec": 90,
+      "physics_noise": 0.0
+    },
+    "normal": {
+      "terminator_degrees_per_sec": 3.4,
+      "required_links": 3,
+      "source_count": 4,
+      "city_count": 3,
+      "time_limit_sec": 75,
+      "physics_noise": 0.08
+    },
+    "hard": {
+      "terminator_degrees_per_sec": 4.6,
+      "required_links": 4,
+      "source_count": 5,
+      "city_count": 4,
+      "time_limit_sec": 60,
+      "physics_noise": 0.16
+    }
+  },
+  "sources": [
+    { "id": "solar", "kind": "solar", "day_only": true },
+    { "id": "wind", "kind": "wind", "day_only": false },
+    { "id": "hydro", "kind": "hydro", "day_only": false },
+    { "id": "geo", "kind": "geo", "day_only": false },
+    { "id": "ocean", "kind": "ocean", "day_only": false }
+  ],
+  "scoring_weights": {
+    "link_complete": 12,
+    "first_try_link": 4,
+    "redraw": -1,
+    "source_lost_to_night": -3,
+    "k_aligned": 8
+  },
+  "ledger_on_clear": {
+    "power_multiply": 3.2,
+    "meters": { "energy": 0.12 }
+  },
+  "ledger_on_force": {
+    "action": "overload_burn",
+    "power_multiply": 0.85,
+    "meters": { "habitat": -0.12, "health": -0.04 }
+  }
+}

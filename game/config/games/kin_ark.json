@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "id": "kin_ark",
+  "scene": "res://scenes/games/habitat/KinArk.tscn",
+  "station_id": "habitat",
+  "input_map": {
+    "thrust_up": ["ui_up", "key_w", "gamepad_left_y_neg"],
+    "thrust_left": ["ui_left", "key_a"],
+    "thrust_right": ["ui_right", "key_d"],
+    "thrust_down": ["ui_down", "key_s"]
+  },
+  "difficulty": {
+    "easy": {
+      "gravity": 42,
+      "thrust": 120,
+      "fuel": 100,
+      "max_impact": 38,
+      "deliveries": 2,
+      "physics_noise": 0.0
+    },
+    "normal": {
+      "gravity": 56,
+      "thrust": 128,
+      "fuel": 80,
+      "max_impact": 28,
+      "deliveries": 3,
+      "physics_noise": 0.05
+    },
+    "hard": {
+      "gravity": 70,
+      "thrust": 132,
+      "fuel": 64,
+      "max_impact": 20,
+      "deliveries": 3,
+      "physics_noise": 0.1
+    }
+  },
+  "cargo": [
+    { "id": "kelp", "biome": "coast" },
+    { "id": "moss", "biome": "tundra" },
+    { "id": "bee", "biome": "meadow" }
+  ],
+  "biomes": [
+    { "id": "coast", "color_token": "neptune" },
+    { "id": "tundra", "color_token": "moon" },
+    { "id": "meadow", "color_token": "earth_land" }
+  ],
+  "scoring_weights": {
+    "soft_land": 14,
+    "hard_land": -18,
+    "fuel_left_per_10": 1,
+    "k_aligned": 8
+  },
+  "ledger_on_clear": {
+    "power_multiply": 1.45,
+    "meters": { "habitat": 0.16, "kinship": 0.06 }
+  },
+  "ledger_on_force": {
+    "action": "hard_landing",
+    "power_multiply": 0.8,
+    "meters": { "habitat": -0.2, "kinship": -0.06 }
+  }
+}

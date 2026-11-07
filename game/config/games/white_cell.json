@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "id": "white_cell",
+  "scene": "",
+  "station_id": "health",
+  "stub": true,
+  "note": "Bloodstream courier. Not FPS deathmatch. Pack later."
+}

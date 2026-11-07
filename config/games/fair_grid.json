@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "id": "fair_grid",
+  "scene": "",
+  "station_id": "fair_share",
+  "stub": true,
+  "note": "High-latency regional routing. One kid per region when live."
+}

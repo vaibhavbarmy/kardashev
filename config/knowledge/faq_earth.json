@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "id": "faq_earth",
+  "entries": [
+    {
+      "id": "what_is_k",
+      "match": ["kardashev", "what is k", "type 1", "ledger"],
+      "answer_i18n": "faq.what_is_k"
+    },
+    {
+      "id": "why_not_force",
+      "match": ["nuke", "shoot", "force", "explode"],
+      "answer_i18n": "faq.why_not_force"
+    },
+    {
+      "id": "how_to_weave",
+      "match": ["weave", "power line", "terminator", "draw"],
+      "answer_i18n": "faq.how_to_weave"
+    }
+  ]
+}

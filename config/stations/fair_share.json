@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "id": "fair_share",
+  "playable": false,
+  "theme": "ubi_opportunity",
+  "game_id": "fair_grid",
+  "knowledge_set": "fair_share",
+  "egg_ids": [],
+  "meters": ["fair_share"],
+  "unlocks_from_chapter": null,
+  "i18n_title": "station.fair_share.title",
+  "i18n_blurb": "station.fair_share.blurb",
+  "stub": true
+}

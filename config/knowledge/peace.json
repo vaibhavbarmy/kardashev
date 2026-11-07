@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "id": "peace",
+  "items": [
+    {
+      "id": "convert",
+      "bloom": 2,
+      "prompt_i18n": "know.peace.convert.q",
+      "choices": [
+        { "id": "a", "i18n": "know.peace.convert.a", "correct": true },
+        { "id": "b", "i18n": "know.peace.convert.b", "correct": false },
+        { "id": "c", "i18n": "know.peace.convert.c", "correct": false }
+      ],
+      "misconception": "know.peace.convert.miss",
+      "hint_i18n": "know.peace.convert.hint"
+    },
+    {
+      "id": "escalation",
+      "bloom": 3,
+      "prompt_i18n": "know.peace.escalation.q",
+      "choices": [
+        { "id": "a", "i18n": "know.peace.escalation.a", "correct": true },
+        { "id": "b", "i18n": "know.peace.escalation.b", "correct": false },
+        { "id": "c", "i18n": "know.peace.escalation.c", "correct": false }
+      ],
+      "misconception": "know.peace.escalation.miss",
+      "hint_i18n": "know.peace.escalation.hint"
+    }
+  ]
+}

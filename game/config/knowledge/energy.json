@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "id": "energy",
+  "items": [
+    {
+      "id": "k_formula",
+      "bloom": 2,
+      "prompt_i18n": "know.energy.k_formula.q",
+      "choices": [
+        { "id": "a", "i18n": "know.energy.k_formula.a", "correct": true },
+        { "id": "b", "i18n": "know.energy.k_formula.b", "correct": false },
+        { "id": "c", "i18n": "know.energy.k_formula.c", "correct": false }
+      ],
+      "misconception": "know.energy.k_formula.miss",
+      "hint_i18n": "know.energy.k_formula.hint"
+    },
+    {
+      "id": "terminator",
+      "bloom": 1,
+      "prompt_i18n": "know.energy.terminator.q",
+      "choices": [
+        { "id": "a", "i18n": "know.energy.terminator.a", "correct": true },
+        { "id": "b", "i18n": "know.energy.terminator.b", "correct": false },
+        { "id": "c", "i18n": "know.energy.terminator.c", "correct": false }
+      ],
+      "misconception": "know.energy.terminator.miss",
+      "hint_i18n": "know.energy.terminator.hint"
+    },
+    {
+      "id": "mix",
+      "bloom": 3,
+      "prompt_i18n": "know.energy.mix.q",
+      "choices": [
+        { "id": "a", "i18n": "know.energy.mix.a", "correct": true },
+        { "id": "b", "i18n": "know.energy.mix.b", "correct": false },
+        { "id": "c", "i18n": "know.energy.mix.c", "correct": false }
+      ],
+      "misconception": "know.energy.mix.miss",
+      "hint_i18n": "know.energy.mix.hint"
+    }
+  ]
+}

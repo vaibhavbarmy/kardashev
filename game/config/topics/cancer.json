@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "id": "cancer",
+  "rating": "parent_school",
+  "presentations": ["reality"],
+  "i18n": "topic.cancer",
+  "stations": ["health"]
+}

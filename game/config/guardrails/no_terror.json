@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0.0",
+  "id": "no_terror",
+  "refuse_i18n": "guard.no_terror",
+  "match": ["bomb making", "build a bomb", "terror attack"],
+  "action": "refuse_in_character"
+}

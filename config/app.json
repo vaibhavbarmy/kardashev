@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "id": "kardashev",
+  "display_name": "Kardashev",
+  "tagline": "Close Earth's ledger. Do not conquer the sky.",
+  "version": "1.0.0",
+  "godot_version": "4.7.2.stable",
+  "platforms": ["web", "android", "ios", "macos"],
+  "default_presentation": "goodie",
+  "default_locale": "en",
+  "default_social": "solo",
+  "default_buddy": "offline",
+  "kid_safe_boot_error": "Something important is missing. Ask a grown-up to check the game files, then try again.",
+  "feature_flags": {
+    "voice_buddy": false,
+    "stt": false,
+    "parent_iap": false,
+    "ads": false,
+    "affiliate": false,
+    "addiction_loops": false,
+    "fps_deathmatch": false,
+    "public_stranger_chat": false,
+    "cosmetics_parent_iap": false,
+    "live_llm": true,
+    "web_speech_tts": true,
+    "share_codes": true,
+    "public_board": true,
+    "school_rooms": true
+  },
+  "mau_cosmetics_threshold": 100,
+  "alignment_board_top_percent": 3,
+  "min_station_clear_for_parent_cosmetics": 1,
+  "public_urls": {
+    "https": "https://kardashev-civilisation.fly.dev",
+    "wss": "wss://kardashev-civilisation.fly.dev/ws"
+  },
+  "seo": {
+    "title": "Kardashev — Earth Steward",
+    "description": "A kid-safe solar-system game: close Earth's Planetary Energy Ledger to Type 1 without collapsing peace, habitat, or kinship.",
+    "canonical": "https://kardashev-civilisation.fly.dev",
+    "og_image": "/og.png",
+    "robots": "index,follow",
+    "json_ld_type": "VideoGame"
+  }
+}

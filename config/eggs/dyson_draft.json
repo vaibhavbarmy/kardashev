@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "id": "dyson_draft",
+  "type": 2,
+  "kid_safe": true,
+  "scene": "res://scenes/eggs/DysonDraft.tscn",
+  "unlock": {
+    "station": "energy",
+    "min_score": 40,
+    "min_energy_meter": 0.55
+  },
+  "i18n_title": "egg.dyson.title",
+  "i18n_body": "egg.dyson.body"
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "look": "solar_system_void",
+  "colors": {
+    "void": "#07080C",
+    "void_lift": "#10131A",
+    "panel": "#12151E",
+    "panel_edge": "#2A3142",
+    "solar_gold": "#F5C542",
+    "solar_gold_dim": "#8A6E1C",
+    "earth_teal": "#2EC4B6",
+    "earth_teal_dim": "#1A6E67",
+    "mars_rust": "#C1440E",
+    "mars_rust_dim": "#6E2A12",
+    "text_primary": "#E8ECF4",
+    "text_muted": "#8B93A7",
+    "text_on_gold": "#1A1403",
+    "focus_ring": "#F5C542",
+    "mercury": "#9A9386",
+    "venus": "#E3C16F",
+    "earth": "#2E6B9E",
+    "earth_land": "#3D7A4A",
+    "moon": "#C6C2B6",
+    "mars": "#C1440E",
+    "jupiter": "#C88B3A",
+    "saturn": "#D4B483",
+    "uranus": "#7FCBD4",
+    "neptune": "#2E5A9C",
+    "milky_band": "#1B1E2A"
+  },
+  "fonts": {
+    "body": "res://assets/fonts/AtkinsonHyperlegible-Regular.ttf",
+    "body_bold": "res://assets/fonts/AtkinsonHyperlegible-Bold.ttf",
+    "display": "res://assets/fonts/Sora-SemiBold.ttf",
+    "display_bold": "res://assets/fonts/Sora-Bold.ttf",
+    "fallback_body": "Sans-Serif",
+    "fallback_display": "Sans-Serif",
+    "fallback_note": "If vendor files are missing, Godot uses the theme default sans. Install Atkinson Hyperlegible (OFL) and Sora (OFL) into game/assets/fonts/."
+  },
+  "type": {
+    "body_size": 16,
+    "body_min_readable": 14,
+    "caption_size": 13,
+    "title_size": 28,
+    "display_size": 36,
+    "k_readout_size": 42,
+    "line_spacing": 4
+  },
+  "radii": {
+    "panel": 8,
+    "button": 6,
+    "pin": 22
+  },
+  "signature": "dawn_terminator_ring"
+}

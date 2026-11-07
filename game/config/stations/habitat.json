@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "habitat",
+  "playable": true,
+  "theme": "climate_species_environment",
+  "game_id": "kin_ark",
+  "knowledge_set": "habitat",
+  "egg_ids": ["galaxy_choir"],
+  "meters": ["habitat", "kinship"],
+  "unlocks_from_chapter": "soft_ground",
+  "i18n_title": "station.habitat.title",
+  "i18n_blurb": "station.habitat.blurb",
+  "region": "biome_band",
+  "surprise_tables": [
+    { "id": "seed_cache", "weight": 0.1, "i18n": "surprise.seed_cache" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "id": "energy_steward",
+  "rating": "all_ages",
+  "presentations": ["goodie", "reality"],
+  "i18n": "topic.energy_steward",
+  "stations": ["energy"]
+}

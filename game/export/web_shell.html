@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<title>Kardashev — Earth Steward</title>
+	<meta name="description" content="A kid-safe solar-system game: close Earth's Planetary Energy Ledger to Type 1 without collapsing peace, habitat, or kinship.">
+	<link rel="canonical" href="https://kardashev-civilisation.fly.dev/">
+	<meta name="robots" content="index,follow">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Kardashev — Earth Steward">
+	<meta property="og:description" content="Close Earth's energy ledger to K = 1.0. Force fails. Stewardship wins.">
+	<meta property="og:url" content="https://kardashev-civilisation.fly.dev/">
+	<meta name="theme-color" content="#07080C">
+	<script type="application/ld+json">
+	{"@context":"https://schema.org","@type":"VideoGame","name":"Kardashev","description":"Close Earth's Planetary Energy Ledger to Type 1 without collapsing peace, habitat, or kinship.","applicationCategory":"Game","operatingSystem":"Web, Android, iOS","isFamilyFriendly":true}
+	</script>
+	<style>
+		html, body, #canvas { margin: 0; padding: 0; border: 0; }
+		body { color: #E8ECF4; background: #07080C; overflow: hidden; touch-action: none; font-family: system-ui, sans-serif; }
+		#canvas { display: block; width: 100%; height: 100%; }
+		#canvas:focus { outline: none; }
+		#status { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: $GODOT_SPLASH_COLOR; }
+		#status-notice { display: none; background: #12151E; border: 1px solid #C1440E; color: #E8ECF4; padding: 1rem; }
+	</style>
+	$GODOT_HEAD_INCLUDE
+</head>
+<body>
+	<canvas id="canvas" tabindex="1">Your browser does not support the canvas tag.</canvas>
+	<noscript>JavaScript is required to play Kardashev.</noscript>
+	<div id="status"><progress id="status-progress"></progress><div id="status-notice"></div></div>
+	<script>
+	const GODOT_CONFIG = $GODOT_CONFIG;
+	const GODOT_THREADS_ENABLED = $GODOT_THREADS_ENABLED;
+	const engine = new Engine(GODOT_CONFIG);
+	const statusOverlay = document.getElementById("status");
+	const statusNotice = document.getElementById("status-notice");
+	engine.startGame({
+		canvas: document.getElementById("canvas"),
+		onProgress: function (current, total) {
+			const bar = document.getElementById("status-progress");
+			if (bar && total > 0) { bar.value = current; bar.max = total; }
+		}
+	}).then(function () {
+		if (statusOverlay) statusOverlay.remove();
+	}).catch(function (err) {
+		console.error(err);
+		if (statusNotice) {
+			statusNotice.style.display = "block";
+			statusNotice.textContent = String(err);
+		}
+	});
+	</script>
+</body>
+</html>

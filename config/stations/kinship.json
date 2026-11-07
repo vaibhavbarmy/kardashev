@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "id": "kinship",
+  "playable": false,
+  "theme": "community_isolation",
+  "game_id": "mind_harbor",
+  "knowledge_set": "kinship",
+  "egg_ids": [],
+  "meters": ["kinship"],
+  "unlocks_from_chapter": null,
+  "i18n_title": "station.kinship.title",
+  "i18n_blurb": "station.kinship.blurb",
+  "stub": true
+}

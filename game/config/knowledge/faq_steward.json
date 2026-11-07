@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "id": "faq_steward",
+  "entries": [
+    {
+      "id": "lonely",
+      "match": ["lonely", "sad", "alone", "no friends"],
+      "answer_i18n": "faq.lonely"
+    },
+    {
+      "id": "stuck",
+      "match": ["stuck", "too hard", "cannot win"],
+      "answer_i18n": "faq.stuck"
+    }
+  ]
+}

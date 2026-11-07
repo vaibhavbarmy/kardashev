@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "default_mode": "offline",
+  "never_store_prompts_by_default": true,
+  "offline": {
+    "corpus": ["knowledge/faq_earth.json", "knowledge/faq_steward.json"],
+    "scripted_guide": true,
+    "tts": "os_or_web_speech"
+  },
+  "providers": [
+    {
+      "id": "openai_compatible",
+      "label": "Parent OpenAI-compatible key",
+      "endpoint_env": "KARDASHEV_LLM_ENDPOINT",
+      "key_env": "KARDASHEV_LLM_KEY",
+      "models": ["gpt-4o-mini", "gpt-4.1-mini"],
+      "parent_supplied": true
+    }
+  ],
+  "models": [
+    { "id": "offline_faq", "provider": "offline", "default": true }
+  ],
+  "guardrail_ids": [
+    "no_self_harm",
+    "no_nsfw",
+    "no_slurs",
+    "no_terror",
+    "no_cruelty",
+    "goal_alignment"
+  ],
+  "off_goal_reply_i18n": "buddy.off_goal",
+  "voice_flag": "voice_buddy"
+}

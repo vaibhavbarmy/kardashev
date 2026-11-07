@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "parent_iap_enabled": false,
+  "unlock_rules": {
+    "require_station_clear_or": true,
+    "mau_and_top_percent": {
+      "mau": 100,
+      "top_percent": 3,
+      "board": "alignment"
+    }
+  },
+  "items": [
+    {
+      "id": "terminator_gold",
+      "rarity": "common",
+      "source": "share_unlock",
+      "i18n": "cosmetic.terminator_gold",
+      "flag": "ring_gold"
+    },
+    {
+      "id": "teal_wake",
+      "rarity": "uncommon",
+      "source": "station_clear",
+      "requires_station": "energy",
+      "i18n": "cosmetic.teal_wake",
+      "flag": "wake_teal"
+    },
+    {
+      "id": "choir_veil",
+      "rarity": "rare",
+      "source": "egg",
+      "requires_egg": "galaxy_choir",
+      "i18n": "cosmetic.choir_veil",
+      "flag": "veil_choir"
+    }
+  ]
+}

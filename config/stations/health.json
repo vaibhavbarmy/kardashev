@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "id": "health",
+  "playable": false,
+  "theme": "care_not_deathmatch",
+  "game_id": "white_cell",
+  "knowledge_set": "health",
+  "egg_ids": [],
+  "meters": ["health"],
+  "unlocks_from_chapter": null,
+  "i18n_title": "station.health.title",
+  "i18n_blurb": "station.health.blurb",
+  "stub": true
+}

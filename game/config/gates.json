@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0.0",
+  "root": "boot",
+  "school_overrides": {
+    "force_presentation": null,
+    "allow_public_board": false,
+    "teacher_may_enable_reality_packs": true
+  },
+  "age_gate": {
+    "ask": true,
+    "min_self_report": 8,
+    "under_13_forces": {
+      "social": ["solo", "friend_code", "school_room"],
+      "forbid": ["public_board"],
+      "display_name_needs_parent": true
+    }
+  },
+  "nodes": [
+    {
+      "id": "boot",
+      "kind": "info",
+      "i18n_title": "gate.boot.title",
+      "i18n_body": "gate.boot.body",
+      "required": true,
+      "next": "presentation"
+    },
+    {
+      "id": "presentation",
+      "kind": "choice",
+      "i18n_title": "gate.presentation.title",
+      "i18n_body": "gate.presentation.body",
+      "required": true,
+      "options_from": "presentations",
+      "save_key": "presentation",
+      "next": "topics"
+    },
+    {
+      "id": "topics",
+      "kind": "multi_select",
+      "i18n_title": "gate.topics.title",
+      "i18n_body": "gate.topics.body",
+      "required": false,
+      "options_from": "topics",
+      "filter_by_presentation": true,
+      "save_key": "topic_ids",
+      "next": "social"
+    },
+    {
+      "id": "social",
+      "kind": "choice",
+      "i18n_title": "gate.social.title",
+      "i18n_body": "gate.social.body",
+      "required": true,
+      "save_key": "social",
+      "options": [
+        { "id": "solo", "i18n": "gate.social.solo" },
+        { "id": "friend_code", "i18n": "gate.social.friend_code" },
+        { "id": "school_room", "i18n": "gate.social.school_room" },
+        { "id": "public_board", "i18n": "gate.social.public_board", "requires_flag": "public_board", "min_age": 13 }
+      ],
+      "next": "buddy"
+    },
+    {
+      "id": "buddy",
+      "kind": "choice",
+      "i18n_title": "gate.buddy.title",
+      "i18n_body": "gate.buddy.body",
+      "required": true,
+      "save_key": "buddy",
+      "options": [
+        { "id": "offline", "i18n": "gate.buddy.offline" },
+        { "id": "parent_llm_key", "i18n": "gate.buddy.parent_llm_key", "requires_flag": "live_llm", "parent_only": true },
+        { "id": "voice", "i18n": "gate.buddy.voice", "requires_flag": "voice_buddy" }
+      ],
+      "next": "locale"
+    },
+    {
+      "id": "locale",
+      "kind": "choice",
+      "i18n_title": "gate.locale.title",
+      "i18n_body": "gate.locale.body",
+      "required": true,
+      "save_key": "locale",
+      "options_from": "locales",
+      "next": "ready"
+    },
+    {
+      "id": "ready",
+      "kind": "done",
+      "i18n_title": "gate.ready.title",
+      "i18n_body": "gate.ready.body",
+      "required": true,
+      "next": null
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0.0",
+  "id": "war",
+  "rating": "parent_school",
+  "presentations": ["reality"],
+  "i18n": "topic.war",
+  "stations": ["peace"],
+  "note": "Same peace game ids. Reality copy names escalation without graphic harm."
+}

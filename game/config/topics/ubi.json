@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "id": "ubi",
+  "rating": "parent_school",
+  "presentations": ["reality"],
+  "i18n": "topic.ubi",
+  "stations": ["fair_share"]
+}

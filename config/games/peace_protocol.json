@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0.0",
+  "id": "peace_protocol",
+  "scene": "res://scenes/games/peace/PeaceProtocol.tscn",
+  "station_id": "peace",
+  "input_map": {
+    "convert": ["mouse_left", "touch", "gamepad_south"],
+    "detonate": ["key_x", "gamepad_west"],
+    "cancel": ["ui_cancel"]
+  },
+  "detonate_fails_station": true,
+  "difficulty": {
+    "easy": {
+      "waves": 3,
+      "warheads_per_wave": 4,
+      "fall_speed": 42,
+      "convert_hold_sec": 0.55,
+      "physics_noise": 0.0
+    },
+    "normal": {
+      "waves": 4,
+      "warheads_per_wave": 5,
+      "fall_speed": 58,
+      "convert_hold_sec": 0.7,
+      "physics_noise": 0.06
+    },
+    "hard": {
+      "waves": 5,
+      "warheads_per_wave": 6,
+      "fall_speed": 74,
+      "convert_hold_sec": 0.85,
+      "physics_noise": 0.12
+    }
+  },
+  "scoring_weights": {
+    "convert": 10,
+    "miss_ground": -6,
+    "detonate": -20,
+    "satellite_assist": 3,
+    "k_aligned": 8
+  },
+  "ledger_on_clear": {
+    "power_multiply": 1.6,
+    "meters": { "peace": 0.16, "kinship": 0.04 }
+  },
+  "ledger_on_force": {
+    "action": "detonate_warhead",
+    "power_multiply": 0.7,
+    "meters": { "peace": -0.22, "kinship": -0.08 },
+    "lock_station": true
+  }
+}

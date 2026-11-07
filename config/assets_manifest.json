@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "policy": "Only CC0, CC-BY, MIT, or SIL OFL. No scraped itch games. Credit even when optional.",
+  "assets": [
+    {
+      "id": "atkinson_hyperlegible",
+      "kind": "font",
+      "license": "OFL-1.1",
+      "source": "https://github.com/googlefonts/atkinson-hyperlegible",
+      "attribution": "Braille Institute — Atkinson Hyperlegible",
+      "paths": [
+        "game/assets/fonts/AtkinsonHyperlegible-Regular.ttf",
+        "game/assets/fonts/AtkinsonHyperlegible-Bold.ttf",
+        "game/assets/fonts/AtkinsonHyperlegible-Italic.ttf",
+        "game/assets/fonts/AtkinsonHyperlegible-BoldItalic.ttf",
+        "game/assets/fonts/OFL-Atkinson.txt"
+      ],
+      "used_in": ["body text"]
+    },
+    {
+      "id": "sora",
+      "kind": "font",
+      "license": "OFL-1.1",
+      "source": "https://github.com/sora-xor/sora-font",
+      "attribution": "Sora by sora-xor / Fontshare, SIL OFL",
+      "paths": [
+        "game/assets/fonts/Sora-Regular.ttf",
+        "game/assets/fonts/Sora-SemiBold.ttf",
+        "game/assets/fonts/Sora-Bold.ttf",
+        "game/assets/fonts/OFL-Sora.txt"
+      ],
+      "used_in": ["display titles"]
+    },
+    {
+      "id": "kenney_space_shooter_redux",
+      "kind": "sprite",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/space-shooter-redux",
+      "attribution": "Kenney.nl (optional)",
+      "paths": ["game/assets/kenney/space-shooter-redux/"],
+      "used_in": ["optional gameplay sprites"],
+      "optional": true
+    },
+    {
+      "id": "kenney_planets",
+      "kind": "sprite",
+      "license": "CC0-1.0",
+      "source": "https://kenney.nl/assets/planets",
+      "attribution": "Kenney.nl (optional)",
+      "paths": ["game/assets/kenney/planets/"],
+      "used_in": ["optional planet layers"],
+      "optional": true
+    },
+    {
+      "id": "procedural_starfield",
+      "kind": "generated",
+      "license": "CC0-1.0",
+      "source": "in-repo Godot shader + CPU stars",
+      "attribution": "Kardashev project",
+      "paths": ["game/shaders/starfield.gdshader"],
+      "used_in": ["hub background"]
+    },
+    {
+      "id": "procedural_earth",
+      "kind": "generated",
+      "license": "CC0-1.0",
+      "source": "in-repo shader + Blender hero optional",
+      "attribution": "Kardashev project",
+      "paths": ["game/shaders/earth_terminator.gdshader", "tools/blender/earth_lowpoly.py"],
+      "used_in": ["Earth hub"]
+    },
+    {
+      "id": "procedural_sfx",
+      "kind": "audio",
+      "license": "CC0-1.0",
+      "source": "in-repo AudioStreamGenerator tones",
+      "attribution": "Kardashev project",
+      "paths": ["game/autoload/Sfx.gd"],
+      "used_in": ["UI and station cues when wav missing"]
+    }
+  ]
+}

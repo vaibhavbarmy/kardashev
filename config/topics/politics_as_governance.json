@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0.0",
+  "id": "politics_as_governance",
+  "rating": "parent_school",
+  "presentations": ["reality"],
+  "i18n": "topic.politics_as_governance",
+  "stations": ["fair_share", "peace"]
+}

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://kardashevweave"]
+
+[ext_resource type="Script" path="res://scenes/games/insolation/InsolationWeave.gd" id="1"]
+
+[node name="InsolationWeave" type="Node2D"]
+script = ExtResource("1")

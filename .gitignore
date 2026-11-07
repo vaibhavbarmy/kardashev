@@ -1,0 +1,39 @@
+# Godot
+game/.godot/
+game/*.translation
+*.uid
+export_output/
+*.apk
+*.aab
+*.ipa
+*.xcframework
+
+# Rust
+server/target/
+**/*.rs.bk
+
+# OS / editors
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+
+# Local caches
+.cache/
+tmp/
+tools/.download/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Export templates (too large)
+*.tpz

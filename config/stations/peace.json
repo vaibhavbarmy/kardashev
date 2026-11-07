@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "peace",
+  "playable": true,
+  "theme": "avoid_escalation",
+  "game_id": "peace_protocol",
+  "knowledge_set": "peace",
+  "egg_ids": [],
+  "meters": ["peace"],
+  "unlocks_from_chapter": "hold_fire",
+  "i18n_title": "station.peace.title",
+  "i18n_blurb": "station.peace.blurb",
+  "region": "orbit_belt",
+  "surprise_tables": [
+    { "id": "treaty_window", "weight": 0.1, "i18n": "surprise.treaty_window" }
+  ]
+}
